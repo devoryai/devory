@@ -92,6 +92,13 @@ Devory uses `Core`, `Pro`, and `Teams` as product plan language.
 - [docs/vscode-extension.md](docs/vscode-extension.md) — VS Code control surface details
 - [docs/routing-summary.md](docs/routing-summary.md) — routing outcome ledger and summary behavior
 
+## Contributing, security and conduct
+
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to propose a change. Every commit must be signed off under the [Developer Certificate of Origin](https://developercertificate.org) (`git commit -s`), and a `dco` CI check enforces this on pull requests.
+- [SECURITY.md](SECURITY.md): report vulnerabilities privately, never in a public issue.
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): Contributor Covenant 2.1.
+- The MIT License covers the code, not the Devory name or logo. A trademark policy will be published here once it is approved.
+
 ## Secret scanning
 
 Env files (`.env*`, except `*.example` templates) and key files are never tracked. `.github/workflows/secret-scan.yml` runs [gitleaks](https://github.com/gitleaks/gitleaks) 8.21.2 on every push and pull request. It scans all tracked files and the new commits, and fails on any finding. The allowlist is in `.gitleaks.toml`.
